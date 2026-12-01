@@ -1,6 +1,6 @@
 {
   "lastCommitDate": "2026-11-19T00:00:00.000Z",
-  "lastCheckedDate": "2026-11-29T23:18:51.336Z",
+  "lastCheckedDate": "2026-12-01T07:54:03.771Z",
   "hunger": 100,
   "mood": "deceased",
   "alive": false,
@@ -28,8 +28,6 @@
       "spark": [
         0,
         0,
-        0,
-        0,
         6,
         7,
         4,
@@ -46,6 +44,8 @@
         2,
         0,
         1,
+        0,
+        0,
         0,
         0,
         0,
