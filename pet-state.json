@@ -1,6 +1,6 @@
 {
   "lastCommitDate": "2026-12-14T00:00:00.000Z",
-  "lastCheckedDate": "2026-12-15T13:28:25.169Z",
+  "lastCheckedDate": "2026-12-16T08:09:23.730Z",
   "hunger": 100,
   "mood": "deceased",
   "alive": false,
@@ -22,11 +22,10 @@
   },
   "cache": {
     "streak": {
-      "current": 1,
+      "current": 0,
       "longest": 61,
       "activeDays": 188,
       "spark": [
-        3,
         2,
         0,
         1,
@@ -55,6 +54,7 @@
         1,
         0,
         1,
+        0,
         0
       ],
       "totalContributions": 2515
