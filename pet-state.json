@@ -1,6 +1,6 @@
 {
   "lastCommitDate": "2026-12-14T00:00:00.000Z",
-  "lastCheckedDate": "2026-12-18T21:17:44.380Z",
+  "lastCheckedDate": "2026-12-19T20:30:16.284Z",
   "hunger": 100,
   "mood": "deceased",
   "alive": false,
@@ -26,7 +26,6 @@
       "longest": 61,
       "activeDays": 188,
       "spark": [
-        1,
         0,
         0,
         0,
@@ -52,6 +51,7 @@
         1,
         0,
         1,
+        0,
         0,
         0,
         0,
