@@ -1,6 +1,6 @@
 {
   "lastCommitDate": "2026-12-14T00:00:00.000Z",
-  "lastCheckedDate": "2026-12-19T20:30:16.284Z",
+  "lastCheckedDate": "2026-12-20T20:43:03.373Z",
   "hunger": 100,
   "mood": "deceased",
   "alive": false,
@@ -40,7 +40,6 @@
         0,
         0,
         0,
-        0,
         1,
         1,
         1,
@@ -51,6 +50,7 @@
         1,
         0,
         1,
+        0,
         0,
         0,
         0,
